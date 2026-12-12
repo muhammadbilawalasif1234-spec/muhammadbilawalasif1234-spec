@@ -27,6 +27,26 @@ I enjoy creating user-friendly mobile experiences and am currently strengthening
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+### I&V Editor — AI Photo & Video Editor
+
+An Android-focused multimedia editing application
+developed using React Native CLI and TypeScript.
+
+Project scope:
+- Photo editing and image adjustments
+- Video trimming, cutting and splitting
+- Audio editing and MP3 conversion
+- AI-assisted image and video tools
+- AR camera functionality
+- Media export workflows
+
+My contribution:
+- Figma-based UI implementation
+- AI-assisted feature development
+- Feature integration and troubleshooting
+- Android application build workflows
+
+Status: Development and testing
 | [Spendly – Expense Tracker](https://github.com/muhammadbilawalasif1234-spec/ExpenseTrackerApp) | Personal finance mobile app with expense tracking and custom mobile interfaces. | React Native, Expo, Firebase |
 | [AI Chat Assistant](https://github.com/muhammadbilawalasif1234-spec/AI-ChatBotApp) | AI chat application with multilingual UI, themes and Gemini API integration. | React Native CLI, TypeScript, Gemini API |
 
